@@ -1,5 +1,4 @@
-/* KY THE BUSY BEE — shared design system.
-   Change the colors below to recolor the entire portfolio. */
+/* Busy Bee portfolio: shared colors, typography, and layout. */
 :root{--black:#050505;--gold:#f5bd42;--gold-light:#ffe4a2;--gold-dark:#a77a24;--teal:#00d5d3;--text:#f4f0e9;--muted:#c9c5bd;--line:#79571f;--display:Georgia,'Times New Roman',serif;--body:Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--text);font-family:var(--body);line-height:1.5}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--teal);outline-offset:5px}img{display:block;max-width:100%;object-fit:cover}p,h1,h2,h3{margin:0}h1,h2,h3{font-family:var(--display);font-weight:500}h2{font-size:clamp(1.8rem,3.1vw,3rem);line-height:1.1;color:var(--gold-light)}h2 em{color:var(--gold);font-weight:600}.container{width:min(100% - 64px,1280px);margin-inline:auto}section[id]{scroll-margin-top:20px}
 /* HEADER */ 
@@ -24,7 +23,7 @@
 @media(max-width:760px){.container{width:calc(100% - 36px)}.nav-wrap{padding:14px 18px;flex-wrap:wrap;gap:10px;justify-content:center}nav{width:100%;justify-content:center;margin:0;gap:20px;font-size:.85rem}.hero{min-height:0}.hero-art{width:100%;opacity:.62;mask-image:linear-gradient(to right,transparent,#000 55%);background-size:contain;background-position:right bottom}.hero-content{padding-block:38px 155px}.hero h2{max-width:100%}.hero-description{max-width:90%}.desktop-break{display:none}.busy-bee::before,.busy-bee::after{width:25px}.focus-strip{grid-template-columns:repeat(3,1fr);gap:15px;padding-block:15px}.focus-strip div{border:0;font-size:.85rem}.about-inner{grid-template-columns:1fr;gap:3px}.about-inner img{width:180px;margin:auto}.about-copy{border-left:0;padding:8px 0 15px}.project-grid,.all-projects .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card img{height:100px}.card-body{padding:10px}.profile-grid{grid-template-columns:1fr;gap:20px}.profile-grid>div+div{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.contact{background-size:auto 65%}.cta-inner{padding:25px 10px;background:#050505aa}.footer-inner{flex-wrap:wrap;justify-content:center;text-align:center}.footer-inner p{width:100%}}
 @media(max-width:420px){.actions{gap:9px}.button{padding-inline:14px;font-size:.9rem}.project-grid,.all-projects .project-grid{grid-template-columns:1fr}.project-card img{height:150px}.hero-content{padding-bottom:160px}.hero h1{font-size:3.6rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-/* Gold line-art icons cut from the approved illustration. */
+/* Gold line-art icons for the focus areas. */
 .brand-bee{display:inline-block;width:1.35em;height:1.15em;object-fit:contain;vertical-align:-.15em;margin-right:.12em;mix-blend-mode:screen}
 .focus-strip span img{height:36px;width:43px;object-fit:contain;margin:0 auto;mix-blend-mode:screen}
 /* A small bee in the subtitle gently flips in place; motion is disabled
@@ -32,7 +31,7 @@
 .busy-bee .brand-bee{animation:bee-wiggle 5s ease-in-out infinite}
 @keyframes bee-wiggle{0%,70%,100%{transform:translate(0,0) rotate(0)}78%{transform:translate(6px,-7px) rotate(12deg)}85%{transform:translate(10px,-3px) rotate(-9deg)}92%{transform:translate(2px,1px) rotate(3deg)}}
 
-/* Visual cleanup after reviewing the first live deployment: mask the original artwork's edge and use a text-free teal wave. */
+/* Blend the hero artwork edge and use a text-free teal wave behind About. */
 .hero-art{mask-image:linear-gradient(to right,transparent 0%,transparent 12%,#000 29%)}
 .about{background:linear-gradient(to right,#050505 55%,#05050510 100%),url('assets/cta-right.webp') right bottom / auto 100% no-repeat,#050505}
 .about-copy{background:linear-gradient(to right,#050505ee,#050505b0,transparent)}
