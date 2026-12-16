@@ -36,3 +36,8 @@
 .about{background:linear-gradient(to right,#050505 55%,#05050510 100%),url('assets/cta-right.webp') right bottom / auto 100% no-repeat,#050505}
 .about-copy{background:linear-gradient(to right,#050505ee,#050505b0,transparent)}
 @media(max-width:760px){.hero-art{mask-image:linear-gradient(to right,transparent 0%,transparent 26%,#000 62%)}.about{background:linear-gradient(to right,#050505 40%,#05050580),url('assets/cta-right.webp') right bottom / auto 45% no-repeat,#050505}}
+
+.credentials li.credential-link{padding:0}
+.credential-link>a{display:flex;align-items:flex-start;gap:12px;width:100%;padding:7px 9px;border-radius:7px}
+.credential-link>a>span{font-size:1.8rem;color:var(--gold);min-width:33px;line-height:1.1;text-align:center}
+.credential-link>a:hover strong,.credential-link>a:focus-visible strong{text-decoration:underline}
