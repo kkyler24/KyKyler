@@ -31,3 +31,9 @@
    by the reduced-motion preference declared above. */
 .busy-bee .brand-bee{animation:bee-wiggle 5s ease-in-out infinite}
 @keyframes bee-wiggle{0%,70%,100%{transform:translate(0,0) rotate(0)}78%{transform:translate(6px,-7px) rotate(12deg)}85%{transform:translate(10px,-3px) rotate(-9deg)}92%{transform:translate(2px,1px) rotate(3deg)}}
+
+/* Visual cleanup after reviewing the first live deployment: mask the original artwork's edge and use a text-free teal wave. */
+.hero-art{mask-image:linear-gradient(to right,transparent 0%,transparent 12%,#000 29%)}
+.about{background:linear-gradient(to right,#050505 55%,#05050510 100%),url('assets/cta-right.webp') right bottom / auto 100% no-repeat,#050505}
+.about-copy{background:linear-gradient(to right,#050505ee,#050505b0,transparent)}
+@media(max-width:760px){.hero-art{mask-image:linear-gradient(to right,transparent 0%,transparent 26%,#000 62%)}.about{background:linear-gradient(to right,#050505 40%,#05050580),url('assets/cta-right.webp') right bottom / auto 45% no-repeat,#050505}}
