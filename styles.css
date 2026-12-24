@@ -41,3 +41,7 @@
 .credential-link>a{display:flex;align-items:flex-start;gap:12px;width:100%;padding:7px 9px;border-radius:7px}
 .credential-link>a>span{font-size:1.8rem;color:var(--gold);min-width:33px;line-height:1.1;text-align:center}
 .credential-link>a:hover strong,.credential-link>a:focus-visible strong{text-decoration:underline}
+
+/* Keep the dark homepage still after the one-time bee entrance. */
+.hero--bee-entrance .hero-art,
+.hero--bee-entrance .busy-bee .brand-bee{animation:none}
